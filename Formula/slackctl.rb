@@ -5,21 +5,21 @@
 class Slackctl < Formula
   desc "A fast, single-binary Slack CLI for AI agents and humans"
   homepage "https://github.com/cluas/slackctl"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/cluas/slackctl/releases/download/v0.4.0/slackctl_darwin_amd64.tar.gz"
-      sha256 "fa3574f5c59a5471f38f7ab038172b895c91350e69f80ab31e6ccd24e77eee55"
+      url "https://github.com/cluas/slackctl/releases/download/v0.5.0/slackctl_darwin_amd64.tar.gz"
+      sha256 "20ec18447fb95c94ee0afaa69ee45c95e625d1cac8f0018cb27e14ac2ba106a7"
 
       define_method(:install) do
         bin.install "slackctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/cluas/slackctl/releases/download/v0.4.0/slackctl_darwin_arm64.tar.gz"
-      sha256 "5d7ac9e048c4c67e222426f481f6871f971c1ac8d14b49bf5239f4d72ce9eebb"
+      url "https://github.com/cluas/slackctl/releases/download/v0.5.0/slackctl_darwin_arm64.tar.gz"
+      sha256 "502e5a645f65f3d321f2ce81440a5e59867dccf5fb4aa004e8c36cbfd0300e66"
 
       define_method(:install) do
         bin.install "slackctl"
@@ -29,15 +29,15 @@ class Slackctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cluas/slackctl/releases/download/v0.4.0/slackctl_linux_amd64.tar.gz"
-      sha256 "d5ecd3785b1b9b181099eeaafde30dda6ae7052331a14104b2bca8807bb644b8"
+      url "https://github.com/cluas/slackctl/releases/download/v0.5.0/slackctl_linux_amd64.tar.gz"
+      sha256 "b52a6e8620d056935045c0e0b6edf5f72fc65da3b6f30dca898282d3c113c4b6"
       define_method(:install) do
         bin.install "slackctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cluas/slackctl/releases/download/v0.4.0/slackctl_linux_arm64.tar.gz"
-      sha256 "d13303dea7513a5e6423b4c44c1dfa9d7c20bc5cf111bfd7a240cf6a6bcbe083"
+      url "https://github.com/cluas/slackctl/releases/download/v0.5.0/slackctl_linux_arm64.tar.gz"
+      sha256 "bdbd2771b6de88ce9c02dbfc9c148c4705340db24b9be9560761d1b052ca04e4"
       define_method(:install) do
         bin.install "slackctl"
       end
