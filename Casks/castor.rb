@@ -1,6 +1,6 @@
 cask "castor" do
-  version "0.1.2"
-  sha256 "c88b1bae92c2ef6893fc0bbc21d10a9cbce020e308c26884327ac9418068e1c9"
+  version "0.1.3"
+  sha256 "6f39c6c32b9c27ff2c84fd1198c742ce83ecf7f996390780d5988ee311f057f9"
 
   url "https://github.com/Cluas/castor/releases/download/v#{version}/Castor-#{version}-arm64.dmg"
   name "Castor"
